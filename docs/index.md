@@ -1353,6 +1353,25 @@ Correction DM HTML/CSS
 
 -->
 ***
+### Le 30/11
+
+=== "CONTENU DE SÉANCE"    
+    
+    - Bilan d'activités de programmation du T1 :
+        
+        - [**Notes de futurecoder** sur Capytale n°`ba7a-3864065`](https://capytale2.ac-paris.fr/web/c/ba7a-3864065){target=_blank} ;
+        - [**Pyrates** sur Capytale n° b5af-4841135](https://capytale2.ac-paris.fr/web/c/b5af-4841135){target=_blank} ;
+        - [**Bilan des bases de Python** sur Capytale n° e089-4037400](https://capytale2.ac-paris.fr/web/c/e089-4037400)
+
+    - [ Introduction aux fonctions Python pour dessiner avec Turtle sur Capytale n° f291-4755744](https://capytale2.ac-paris.fr/web/c/f291-4755744){target=_blank} ;
+
+    - [ Mise en application des fonctions Python pour décorer un sapin avec Turtle sur Capytale n° 6f46-4755885](https://capytale2.ac-paris.fr/web/c/6f46-4755885){target=_blank} ;
+            
+=== "TRAVAIL À FAIRE"
+
+    - **Eprouver** vos compétences d'interpréteur de script Python en résolvant des défis d'algorithmie avec le robot virtuel [execubot niv_01](https://execubot.fr/game?levels=1+2+37+47+5+7+36+38+56+9+43+35+3+4+70+33+8+27+71+75+66+72+1000&needTuto=true&codeTracker=true){target=_blank} ;
+    
+***
 ### Le 23/11
 
 === "CONTENU DE SÉANCE"    
