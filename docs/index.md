@@ -1234,28 +1234,9 @@ Correction DM HTML/CSS
         - [futurecoder](https://fr.futurecoder.io/course/#IntroducingTheShell){target="_blank"} ;
         - et aller plus loin avec [W3schools](https://www.w3schools.com/python/default.asp){target="_blank"} ;
 
-    - **Prolonger** votre [initiation aux langages HTML/CSS sur la Khanacademy](https://fr.khanacademy.org/computing/computer-programming/html-css){target="_blank"} et aller plus loin avec [W3schools](https://www.w3schools.com/html/default.asp){target="_blank"} ; 
 
-***
-### Le 14/11
 
-=== "CONTENU DE SÉANCE"
-
-    - Evaluation par QCM sur le thème du WEB ;
-
-    - **Rendre** le [TP Créer une page Web sur Capytale n° c691-4301347](https://capytale2.ac-paris.fr/web/c/c691-4301347){target=_blank} ;
-
-    - [**Publier** votre site Web sur GitHub](./Web/github.md){target="_blank"} ;
   
-
-=== "TRAVAIL À FAIRE"
-
-    - **Eprouver** vos compétences d'interpréteur de script Python en résolvant des défis d'algorithmie avec le robot virtuel [execubot niv_01](https://execubot.fr/game?levels=1+2+37+47+5+7+36+38+56+9+43+35+3+4+70+33+8+27+71+75+66+72+1000&needTuto=true&codeTracker=true){target=_blank} ;
-
-    - **Prolonger** votre [initiation aux langages HTML/CSS sur la Khanacademy](https://fr.khanacademy.org/computing/computer-programming/html-css){target="_blank"} et aller plus loin avec [W3schools](https://www.w3schools.com/html/default.asp){target="_blank"} ;
-
-    - **Prolonger** l'apprentissage [des bases de la programmation en Python](https://fr.futurecoder.io/course/#IntroducingTheShell){target="_blank"} ; 
-
 ***
 ### Les 07 et 13/11
 
@@ -1263,95 +1244,41 @@ Correction DM HTML/CSS
 
     - Retour sur [le TP Créer une page Web sur Capytale n° c691-4301347](https://capytale2.ac-paris.fr/web/c/c691-4301347){target=_blank} ;
 
-    - Bilan des [notions essentielles du Web](https://ericecmorlaix.github.io/SNT-2GT4_2025-2026/Web/#quelques-notions-essentielles-a-retenir){target="_blank"} ;
 
-    - **Mesurer** vos compétences sur PIX dans les domaines [du Web parcours `ATSGKN778`](https://app.pix.fr/campagnes/ATSGKN778){target="_blank"} et [de l'Internet parcours `UKXJGG427`](https://app.pix.fr/campagnes/UKXJGG427){target="_blank"} ;
 
-    - **Poursuivre** les leçons de la Khan Academy : [KhanAcademy, introduction à HTML/CSS](https://fr.khanacademy.org/computing/computer-programming/html-css){target=_blank} et en parallèle **copier/coller** vos codes dans des cellules MarkDown d'un [Notebook Jupyter sur Capytale n° 35cd-4096157](https://capytale2.ac-paris.fr/web/c/35cd-4096157){target=_blank},  **enregistrer** une copie de votre travail sur votre iPad dans le dossier de l'application **Carnets** afin d'y **conserver** une trace de votre travail...
-
-    - Pour les plus avancés, [**publier** votre site Web](./Web/github.md){target="_blank"} ;
   
-
-=== "TRAVAIL À FAIRE"
-
-    - **Poursuivre** votre [initiation aux langages HTML/CSS pour faire une page web](https://fr.khanacademy.org/computing/computer-programming/html-css){target="_blank"} ;
-
     - **Finir** l'étape 5 du [TP Créer une page Web sur Capytale n° c691-4301347](https://capytale2.ac-paris.fr/web/c/c691-4301347){target=_blank} et **rendre** votre travail ;
 
-    - **Réviser** le thème du Web : **Lire** [Le cours](https://www.lelivrescolaire.fr/page/30330066){target="_blank"} et **retenir** [l'essentiel](https://www.lelivrescolaire.fr/page/30330018){target="_blank"} à savoir pour une **évaluation par QCM le 14/11.**
     
-    - **Prolonger** l'apprentissage [des bases de la programmation en Python](https://fr.futurecoder.io/course/#IntroducingTheShell){target="_blank"} ; 
-
-
-***
-### Le 16/10
-
-=== "CONTENU DE SÉANCE"
-
-    - **Finir** et les activités demandées dans le paragraphe [Introduction au Web](./Web/#introduction-au-web){target=_blank} ;
-
-    - **Faire** [le TP Créer une page Web sur Capytale n° c691-4301347](https://capytale2.ac-paris.fr/web/c/c691-4301347){target=_blank} ;
-    
-    - **Poursuivre** les leçons de la Khan Academy : [KhanAcademy, introduction à HTML/CSS](https://fr.khanacademy.org/computing/computer-programming/html-css){target=_blank} et en parallèle **copier/coller** vos codes dans des cellules MarkDown d'un [Notebook Jupyter sur Capytale n° 35cd-4096157](https://capytale2.ac-paris.fr/web/c/35cd-4096157){target=_blank},  **enregistrer** une copie de votre travail sur votre iPad dans le dossier de l'application **Carnets** afin d'y **conserver** une trace de votre travail...
-  
-
-=== "TRAVAIL À FAIRE"
-
-    - **Finir** et **rendre** [le TP Créer une page Web sur Capytale n° c691-4301347](https://capytale2.ac-paris.fr/web/c/c691-4301347){target=_blank} pour le 07/11 ;
-    
-    - **Poursuivre** votre [initiation aux langages HTML/CSS pour faire une page web](https://fr.khanacademy.org/computing/computer-programming/html-css){target="_blank"} ;
-
-
-
-
-    
-    - **Faire** les activités demandées dans le paragraphe [Introduction au Web](./Web/#introduction-au-web) ;
-
-    - **Poursuivre** les leçons de la Khan Academy : [KhanAcademy, introduction à HTML/CSS](https://fr.khanacademy.org/computing/computer-programming/html-css){target=_blank} et en parallèle **copier/coller** vos codes dans des cellules MarkDown d'un [Notebook Jupyter sur Capytale n° 35cd-4096157](https://capytale2.ac-paris.fr/web/c/35cd-4096157){target=_blank},  **enregistrer** une copie de votre travail sur votre iPad dans le dossier de l'application **Carnets** afin d'y **conserver** une trace de votre travail...  
-
-
-***
-### Le 25/09
-
-=== "CONTENU DE SÉANCE"
-
-
-
-    - **Rejoindre** la classe sur <https://fr.khanacademy.org/join/QZ4X7WC4>{target="_blank"} pour **suivre** les leçons de la Khan Academy : [KhanAcademy, introduction à HTML/CSS](https://fr.khanacademy.org/computing/computer-programming/html-css){target=_blank} et en parallèle **copier/coller** vos codes dans des cellules MarkDown d'un [Notebook Jupyter sur Capytale n° 35cd-4096157](https://capytale2.ac-paris.fr/web/c/35cd-4096157)
-
-=== "TRAVAIL À FAIRE"
-
-    
-    - **Poursuivre** votre [initiation aux langages HTML/CSS pour faire une page web](https://fr.khanacademy.org/computing/computer-programming/html-css){target="_blank"} ;
-
- 
-
-
-
-
-
-***
-
-    
-    - **Visionner** "Petite histoire de l'informatique" une vidéo réalisée par l'[INRIA](https://www.inria.fr/fr){:target="_blank"} -> ==**relever** les noms propres, dates clefs, mots et acronymes liés à l'informatique ; **Transmettre** vos notes par [mail]== :
-
-    <figure>
-        <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/16udHcMYRFA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </figure>
-
-    > [La playlist comprenant 5 vidéos](https://www.youtube.com/playlist?list=PLWvGMqXvyJAMj8f57Hnk3U7oZP8Gi7OyR)
-
-    - **Faire** le travail demandé sur le notebook [Capytale n°`9115-7076159`](https://capytale2.ac-paris.fr/web/c/9115-7076159){target=_blank} ;
-
 
 - **Exercer** vos compétences de programmation en Python avec [CodEx sur Capytale](https://capytale2.ac-paris.fr/web/c/dd1f-8095090){target="_blank"} et **conserver** une trace de [vos apprentissages Python sur Capytale n°`ba7a-3864065`](https://capytale2.ac-paris.fr/web/c/ba7a-3864065){target=_blank} ;
 
-     - [ Introduction aux fonctions Python pour dessiner avec Turtle sur Capytale n° f291-4755744](https://capytale2.ac-paris.fr/web/c/f291-4755744){target=_blank} ;
-
-     - [ Mise en application des fonctions Python pour décorer un sapin avec Turtle sur Capytale n° 6f46-4755885](https://capytale2.ac-paris.fr/web/c/6f46-4755885){target=_blank} ;
 
 
 -->
+***
+### Du 01/12
+
+=== "CONTENU DE SÉANCE"    
+    
+    - Bilan d'activités WEB du T1 :
+        - [Introduction au WEB sur Capytale n° d583-12650053](https://capytale2.ac-paris.fr/web/c/d583-12650053){target=_blank} ;
+        - [TP Créer une page Web sur Capytale n° c691-4301347](https://capytale2.ac-paris.fr/web/c/c691-4301347){target=_blank} ;
+        - **Lire** [Le cours](https://www.lelivrescolaire.fr/page/30330066){target="_blank"} et **retenir** [l'essentiel](https://www.lelivrescolaire.fr/page/30330018){target="_blank"}  ;
+        - **Finaliser** [votre campagne de rentrée en 2GT](https://app.pix.fr/campagnes/SBKWSQ577){target="_blank"} sur PIX puis **mesurer** vos compétences dans les domaines [du Web parcours `SSPXKN333`](https://app.pix.fr/campagnes/SSPXKN333){target="_blank"} et [de l'Internet parcours `NJAVHB763`](https://app.pix.fr/campagnes/NJAVHB763){target="_blank"} ;
+        - Pour les plus avancés, [**publier** votre site Web](./Web/github.md){target="_blank"} ;
+        
+=== "TRAVAIL À FAIRE"
+
+    - **Finaliser** les activités de programmation en Python des notebook :
+        - [**Bilan des bases de Python** sur Capytale n° e089-4037400](https://capytale2.ac-paris.fr/web/c/e089-4037400) ;
+        - [**Introduction aux fonctions Python pour dessiner avec Turtle** sur Capytale n° f291-4755744](https://capytale2.ac-paris.fr/web/c/f291-4755744){target=_blank} ;
+        - [**Mise en application des fonctions Python pour décorer un sapin avec Turtle** sur Capytale n° 6f46-4755885](https://capytale2.ac-paris.fr/web/c/6f46-4755885){target=_blank} ;
+    
+    - [**Reprendre Pyrates en V2** sur Capytale n° b5af-4841135](https://capytale2.ac-paris.fr/web/c/b5af-4841135){target=_blank} ;
+         
+    - **Eprouver** vos compétences d'interpréteur de script Python en résolvant des défis d'algorithmie avec le robot virtuel [execubot niv_01](https://execubot.fr/game?levels=1+2+37+47+5+7+36+38+56+9+43+35+3+4+70+33+8+27+71+75+66+72+1000&needTuto=true&codeTracker=true){target=_blank} ;
+    
 ***
 ### Le 30/11
 

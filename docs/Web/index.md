@@ -25,11 +25,6 @@ Le Web (toile) désigne un système donnant accès à un ensemble de données (p
 
 > - _Indiquer sur ce document les prénoms de chaque membre de l'équipe_ ;
 
-<!-- 
-## Coder une page WEB en HTML et CSS
-
-- **Faire** [le TP Créer une page Web sur Capytale n° c691-4301347](https://capytale2.ac-paris.fr/web/c/c691-4301347){target=_blank} ; -->
-
 
 ## Quelques notions essentielles à retenir
 
@@ -60,6 +55,10 @@ Le Web (toile) désigne un système donnant accès à un ensemble de données (p
 | Moteur de recherche (Métamoteur) | Un moteur de recherche est un site qui classe les contenus du Web pour être capable de renvoyer les URL des pages correspondantes à une demande qu'un client réalise en utilisant des mots clés  |
 | Cookies | Petits fichiers texte enregistrés lors de la navigation. D'utilité variable, ils peuvent être retirés manuellement ou en configurant le navigateur.  |
 | Référencement Web (Page Rank) | C'est le système de classement des contenus du Web basé sur des algorithmes comme celui du PageRank qui mesure la popularité d'une page Web  |
+
+## Coder une page WEB en HTML et CSS
+
+- **Faire** [le TP Créer une page Web sur Capytale n° c691-4301347](https://capytale2.ac-paris.fr/web/c/c691-4301347){target=_blank} ;
 
 
 ## Publier un site Web
